@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dame Gedefa - Information Technology student portfolio">
+  <title>Dame Gedefa | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Go to homepage">
+        <span class="brand-mark">dg</span>
+        <span class="brand-name">dame.gedefa</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+        </svg>
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="prompt"><span>&gt;</span> hello, world</p>
+      <h1>Dame Gedefa</h1>
+      <p class="subtitle">Information Technology student at Ambo University, Woliso Campus</p>
+      <p class="intro">I build small, well-tested tools for the web and enjoy turning coursework ideas into things people can actually use.</p>
+      <div class="hero-actions">
+        <a class="primary-button" href="#projects">
+          View Projects
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </a>
+        <a class="secondary-button" href="#contact">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8M8 9h2"/></svg>
+          CV
+        </a>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <h2>About</h2>
+        <span class="heading-line"></span>
+      </div>
+      <div class="about-copy">
+        <p>I'm an Information Technology (IT) student at Ambo University, Woliso Campus, with a soft spot for clean interfaces and readable code. Most of what I know comes from building side projects, breaking them, and working out why.</p>
+        <p>Right now I'm deepening my understanding of data structures, databases and how the web works under the hood, while shipping projects end to end.</p>
+      </div>
+    </section>
+
+    <section class="content-section skills-section" id="skills">
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Languages</h3>
+          <div class="tag-list">
+            <span>TypeScript</span><span>Python</span><span>Java</span><span>C++</span><span>SQL</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <h3>Frontend</h3>
+          <div class="tag-list">
+            <span>React</span><span>Tailwind CSS</span><span>HTML</span><span>CSS</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <h3>Backend</h3>
+          <div class="tag-list">
+            <span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>REST APIs</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <h3>Tools</h3>
+          <div class="tag-list">
+            <span>Git</span><span>Linux</span><span>Docker</span><span>VS Code</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section projects-section" id="projects">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <h2>Projects</h2>
+        <span class="heading-line"></span>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Pathfinding Visualizer</h3>
+          <p>An interactive grid that animates Dijkstra, A* and BFS step by step, with draggable walls and adjustable speed.</p>
+          <div class="project-tags"><span>TypeScript</span><span>React</span><span>Algorithms</span></div>
+          <div class="project-links">
+            <a href="#" aria-label="View Pathfinding Visualizer live">Live <span>↗</span></a>
+            <a href="#" aria-label="View Pathfinding Visualizer on GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Study Planner</h3>
+          <p>A weekly planner that turns course deadlines into a balanced study schedule and tracks progress per subject.</p>
+          <div class="project-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+          <div class="project-links">
+            <a href="#" aria-label="View Study Planner live">Live <span>↗</span></a>
+            <a href="#" aria-label="View Study Planner on GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Notes CLI</h3>
+          <p>A fast command-line tool for capturing and searching Markdown notes, with tags and fuzzy matching.</p>
+          <div class="project-tags"><span>Python</span><span>SQLite</span><span>CLI</span></div>
+          <div class="project-links">
+            <a href="#" aria-label="View Notes CLI live">Live <span>↗</span></a>
+            <a href="#" aria-label="View Notes CLI on GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.87c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.82c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section contact-section" id="contact">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <h2>Contact</h2>
+        <span class="heading-line"></span>
+      </div>
+      <p>Interested in working together or have a project in mind? Send me a message.</p>
+      <a class="primary-button" href="mailto:dame.gedefa@example.com">Get in touch</a>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
